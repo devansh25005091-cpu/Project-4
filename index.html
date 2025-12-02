@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Save The Birds Foundation</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+  body { background-color: #d1ffbd; font-family: Verdana, sans-serif; text-align: center; }
+  h1 { color: #006400; border-bottom: 5px dotted #006400; }
+  .box { background: white; border: 2px solid black; margin: 10px; padding: 10px; width: 80%; margin-left: auto; margin-right: auto;}
+  button { background: orange; padding: 10px; border-radius: 10px; font-weight: bold; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<h1>🕊️ SAVE THE BIRDS 🕊️</h1>
+
+<div class="box">
+  <h2>Our Mission</h2>
+  <p>Birds are going instinct and we want to save them.</p>
+</div>
+
+<div class="box">
+  <h2>Upcoming Events</h2>
+  <ul>
+    <li><b>Dec 10:</b> Bird Watching Bootcamp in the Park</li>
+    <li><b>Dec 15:</b>  Door to Door Bread Fundraiser</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h2>Help Us Out!</h2>
+  <p>Buy The Birds Some Seeds.</p>
+  <button onclick="donate()">DONATE NOW</button>
+  <p id="thankyouMsg" style="color: blue;"></p>
+</div>
+
+<div class="box">
+  <h2>Volunteer</h2>
+  Name: <input type="text" id="volName">
+  <button onclick="signUp()">Sign Up</button>
+</div>
+
+<script>
+  function donate() {
+    var msg = document.getElementById("thankyouMsg");
+    msg.innerHTML = "THANK YOU!!! The birds love you!";
+    alert("Money sent!");
+  }
+
+  function signUp() {
+    var name = document.getElementById("volName").value;
+    if (name === "") {
+      alert("Please type your name!");
+    } else {
+      alert("Welcome to the team, " + name + "!");
+    }
+  }
+</script>
+
+</body>
+</html>
